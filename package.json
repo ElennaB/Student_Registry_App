@@ -1,3 +1,4 @@
+
 {
   "name": "MVC-app-integration-tests-example",
   "main": "index.js",
@@ -9,7 +10,8 @@
     "pug": "^3.0.3"
   },
   "scripts": {
-    "test": "mocha tests/*.js",
+    "test": "mocha --no-config --ui tdd \"tests/*.js\"",
     "start": "node index.js"
   }
 }
+
