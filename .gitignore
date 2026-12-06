@@ -7,3 +7,4 @@ yarn-error.log* #
 Environment files (often contain secrets) 
 .env 
 .env.*
+.DS_Store
